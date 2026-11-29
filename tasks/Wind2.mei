@@ -6,10 +6,10 @@
       <fileDesc xml:id="f6qzdq4">
          <titleStmt xml:id="tqsbgfk">
             <title>Wild is the Wind</title>
+            <composer>Dimitri Tiomkin</composer>
+            <lyricist>Ned Washington</lyricist>
             <respStmt>
-               <persName role="composer">Dimitri Tiomkin</persName>
-               <persName role="lyricist">Ned Washington</persName>
-               <persName role="encoder">Anna Hayes</persName>
+            <persName role="encoder">Anna Hayes</persName>
             </respStmt>
          </titleStmt>
          <pubStmt xml:id="p9lwrxo">
