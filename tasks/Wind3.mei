@@ -13,8 +13,11 @@
             </respStmt>
          </titleStmt>
          <pubStmt xml:id="p9lwrxo">
-             <publisher><persName>Anna Hayes</persName></publisher>
+            <publisher><persName>Anna Hayes</persName></publisher>
             <date isodate="2026-10-07" type="encoding-date">2026-10-07</date>
+            <availability>
+               <useRestrict>Available for purposes of academic research and teaching only.</useRestrict>
+          </availability>
          </pubStmt>
       </fileDesc>
       <encodingDesc xml:id="e1vge6la">
@@ -28,7 +31,7 @@
       <workList>
          <work>
             <classification>
-               <genre> Jazz </genre>
+               <genre>Pop</genre>
             </classification>
          </work>
       </workList>
