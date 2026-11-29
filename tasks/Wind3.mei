@@ -17,6 +17,13 @@
             <date isodate="2026-10-07" type="encoding-date">2026-10-07</date>
          </pubStmt>
       </fileDesc>
+      <workList>
+         <work>
+            <classification>
+               <genre> Jazz </genre>
+            </classification>
+         </work>
+      </workList>
       <encodingDesc xml:id="e1vge6la">
          <appInfo xml:id="alcfbbl">
             <application xml:id="a15qnyfw" isodate="2026-10-07T11:11:07" version="6.3.0-425dd7b">
@@ -25,13 +32,6 @@
             </application>
          </appInfo>
       </encodingDesc>
-      <workList>
-         <work>
-            <classification>
-               <genre> Jazz </genre>
-            </classification>
-         </work>
-      </workList>
    </meiHead>
    <music>
       <body>
