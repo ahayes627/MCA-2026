@@ -29,12 +29,11 @@
          </appInfo>
       </encodingDesc>
       <workList>
-         <titleStmt>
-          Wild is the Wind
-         </titleStmt>
          <work>
-            <classification>
-               <genre>Pop</genre>
+           <classification>
+            <termList>
+            <term class="genre">Jazz</term>
+            </termList>
             </classification>
          </work>
       </workList>
